@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/avinaash-g/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/avinaash-g/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/avinaash-g/Leetcode/tree/master/0057-insert-interval) |
+| [0075-sort-colors](https://github.com/avinaash-g/Leetcode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/avinaash-g/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/avinaash-g/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/avinaash-g/Leetcode/tree/master/0134-gas-station) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/avinaash-g/Leetcode/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/avinaash-g/Leetcode/tree/master/0075-sort-colors) |
 | [0151-reverse-words-in-a-string](https://github.com/avinaash-g/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/avinaash-g/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0763-partition-labels](https://github.com/avinaash-g/Leetcode/tree/master/0763-partition-labels) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/avinaash-g/Leetcode/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/avinaash-g/Leetcode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/avinaash-g/Leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/avinaash-g/Leetcode/tree/master/0075-sort-colors) |
 | [0179-largest-number](https://github.com/avinaash-g/Leetcode/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/avinaash-g/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/avinaash-g/Leetcode/tree/master/0242-valid-anagram) |
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/avinaash-g/Leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/avinaash-g/Leetcode/tree/master/0075-sort-colors) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -219,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/avinaash-g/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/avinaash-g/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
