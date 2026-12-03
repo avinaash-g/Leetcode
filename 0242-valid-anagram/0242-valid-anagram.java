@@ -2,29 +2,22 @@ class Solution
 {
     public boolean isAnagram(String s, String t) 
     {
-        int count[]=new int[26];
-
         if(s.length()!=t.length())
         {
             return false;
         }
+        char []s1=s.toCharArray();
+        char []t1=t.toCharArray();
+        Arrays.sort(s1);
+        Arrays.sort(t1);
 
-        for(int i=0;i<s.length();i++)
+        if(Arrays.equals(s1,t1))
         {
-            count[s.charAt(i)-'a']++;
+            return true;
         }
-        for(int i=0;i<t.length();i++)
+        else
         {
-            count[t.charAt(i)-'a']--;
+            return false;
         }
-
-        for(int i=0;i<26;i++)
-        {
-            if(count[i]!=0)
-            {
-                return false;
-            }
-        }
-        return true;
     }
 }
