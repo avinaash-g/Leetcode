@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/avinaash-g/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/avinaash-g/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/avinaash-g/Leetcode/tree/master/0057-insert-interval) |
+| [0066-plus-one](https://github.com/avinaash-g/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/avinaash-g/Leetcode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/avinaash-g/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/avinaash-g/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/avinaash-g/Leetcode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/avinaash-g/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/avinaash-g/Leetcode/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/avinaash-g/Leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/avinaash-g/Leetcode/tree/master/0070-climbing-stairs) |
 | [0523-continuous-subarray-sum](https://github.com/avinaash-g/Leetcode/tree/master/0523-continuous-subarray-sum) |
 ## Pigeonhole Principle
