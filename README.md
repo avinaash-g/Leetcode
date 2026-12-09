@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/avinaash-g/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/avinaash-g/Leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/avinaash-g/Leetcode/tree/master/0070-climbing-stairs) |
+| [0172-factorial-trailing-zeroes](https://github.com/avinaash-g/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0523-continuous-subarray-sum](https://github.com/avinaash-g/Leetcode/tree/master/0523-continuous-subarray-sum) |
 ## Pigeonhole Principle
 |  |
