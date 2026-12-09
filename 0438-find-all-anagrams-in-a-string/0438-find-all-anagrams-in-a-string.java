@@ -3,38 +3,45 @@ class Solution
     public List<Integer> findAnagrams(String s, String p) 
     {
         List<Integer> list=new ArrayList<>();
-
-        Map <Character,Integer> map=new HashMap<>();
-
-        for(int i=0;i<p.length();i++) 
+        if(p.length()>s.length())
         {
-            char ch=p.charAt(i);
-            map.put(ch,map.getOrDefault(ch,0)+1);
+            return list;
         }
 
-        int left=0;
-        Map <Character,Integer> freq=new HashMap<>();
+        Map<Character,Integer> map1=new HashMap<>();
+        Map<Character,Integer> map2=new HashMap<>();
 
-        for(int right=0;right<s.length();right++)
+        for(int i=0;i<p.length();i++)
         {
-            char ch=s.charAt(right);
-            freq.put(ch,freq.getOrDefault(ch,0)+1);
+            char ch=p.charAt(i);
+            map1.put(ch,map1.getOrDefault(ch,0)+1);
+        }
+        for(int i=0;i<p.length();i++)
+        {
+            char ch=s.charAt(i);
+            map2.put(ch,map2.getOrDefault(ch,0)+1);
+        }
 
-            while(right-left+1>p.length())
+        if(map1.equals(map2)){list.add(0);}
+
+        int l=0;
+        for(int r=p.length();r<s.length();r++)
+        {
+            char left=s.charAt(l);
+            map2.put(left,map2.get(left)-1);
+
+            if(map2.get(left)==0)
             {
-                char re=s.charAt(left);
-                freq.put(re,freq.get(re)-1);
-
-                if(freq.get(re)==0)
-                {
-                    freq.remove(re);
-                }
-                left++;
+                map2.remove(left);
             }
 
-            if(map.equals(freq))
+            char right=s.charAt(r);
+            map2.put(right,map2.getOrDefault(right,0)+1);
+            l++;
+
+            if(map1.equals(map2))
             {
-                list.add(left);
+                list.add(l);
             }
         }
         return list;
