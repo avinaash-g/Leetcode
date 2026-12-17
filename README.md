@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/avinaash-g/Leetcode/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/avinaash-g/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/avinaash-g/Leetcode/tree/master/0567-permutation-in-string) |
+| [0657-robot-return-to-origin](https://github.com/avinaash-g/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/avinaash-g/Leetcode/tree/master/0709-to-lower-case) |
 | [0763-partition-labels](https://github.com/avinaash-g/Leetcode/tree/master/0763-partition-labels) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/avinaash-g/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0657-robot-return-to-origin](https://github.com/avinaash-g/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [0682-baseball-game](https://github.com/avinaash-g/Leetcode/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/avinaash-g/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2974-minimum-number-game](https://github.com/avinaash-g/Leetcode/tree/master/2974-minimum-number-game) |
