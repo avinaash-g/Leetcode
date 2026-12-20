@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/avinaash-g/Leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/avinaash-g/Leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/avinaash-g/Leetcode/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/avinaash-g/Leetcode/tree/master/0739-daily-temperatures) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/avinaash-g/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1470-shuffle-the-array](https://github.com/avinaash-g/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/avinaash-g/Leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/avinaash-g/Leetcode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/avinaash-g/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0682-baseball-game](https://github.com/avinaash-g/Leetcode/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/avinaash-g/Leetcode/tree/master/0739-daily-temperatures) |
 | [2104-sum-of-subarray-ranges](https://github.com/avinaash-g/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/avinaash-g/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0739-daily-temperatures](https://github.com/avinaash-g/Leetcode/tree/master/0739-daily-temperatures) |
 | [2104-sum-of-subarray-ranges](https://github.com/avinaash-g/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Queue
 |  |
