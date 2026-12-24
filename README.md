@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/avinaash-g/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/avinaash-g/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/avinaash-g/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
+| [0319-bulb-switcher](https://github.com/avinaash-g/Leetcode/tree/master/0319-bulb-switcher) |
 | [0523-continuous-subarray-sum](https://github.com/avinaash-g/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/avinaash-g/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/avinaash-g/Leetcode/tree/master/1486-xor-operation-in-an-array) |
@@ -421,4 +422,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/avinaash-g/Leetcode/tree/master/3024-type-of-triangle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/avinaash-g/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
