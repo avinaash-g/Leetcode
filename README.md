@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/avinaash-g/Leetcode/tree/master/0763-partition-labels) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/avinaash-g/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/avinaash-g/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1796-second-largest-digit-in-a-string](https://github.com/avinaash-g/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/avinaash-g/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/avinaash-g/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0657-robot-return-to-origin](https://github.com/avinaash-g/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/avinaash-g/Leetcode/tree/master/0709-to-lower-case) |
 | [0763-partition-labels](https://github.com/avinaash-g/Leetcode/tree/master/0763-partition-labels) |
+| [1796-second-largest-digit-in-a-string](https://github.com/avinaash-g/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/avinaash-g/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/avinaash-g/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/avinaash-g/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
